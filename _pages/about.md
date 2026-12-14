@@ -2,18 +2,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href="mailto:anton.bushuiev@cvut.cz" title="Email"><i class="fas fa-envelope"></i> anton.bushuiev@cvut.cz</a> | <a href="https://linkedin.com/in/anton-bushuiev" title="LinkedIn"><i class="fab fa-linkedin-in"></i> LinkedIn</a> | <a href="https://bsky.app/profile/anton-bushuiev.bsky.social" title="Bluesky"><i class="fab fa-bluesky"></i> Bluesky</a> | <a href="https://x.com/AntonBushuiev" title="X"><i class="fab fa-x-twitter"></i> X</a> | <a href="https://github.com/anton-bushuiev" title="GitHub"><i class="fab fa-github"></i> GitHub</a> | <a href="https://scholar.google.com/citations?user=1KKXOA0AAAAJ" title="Google Scholar"><i class="fas fa-graduation-cap"></i> Google Scholar</a> | <a href="https://huggingface.co/anton-bushuiev" title="Hugging Face"> Hugging Face</a>
-
-_styles: |
-  /* Page-specific tweaks: make profile photo smaller */
-  @media (min-width: 400px) {
-    .profile { width: 22%; }
-  }
-  .profile img { max-width: 400px; }
+subtitle: <a href="mailto:anton.bushuiev&#64;cvut&#46;cz">Email</a><a href="https://github.com/anton-bushuiev">GitHub</a><a href="https://scholar.google.com/citations?user=1KKXOA0AAAAJ">Google Scholar</a><a href="https://huggingface.co/anton-bushuiev">Hugging Face</a><a href="https://linkedin.com/in/anton-bushuiev">LinkedIn</a><a href="https://bsky.app/profile/anton-bushuiev.bsky.social">Bluesky</a><a href="https://x.com/AntonBushuiev">X</a>
 
 profile:
   align: right
-  image: #profile_photo.jpg
+  image: # no portrait; set to a file name in assets/img/ to show one
   image_circular: false # crops the image to make it circular
   more_info:
 
@@ -31,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a fourth-year PhD student at the Czech Technical University in Prague and IOCB Prague, supervised by [Josef Sivic](https://scholar.google.com/citations?user=NCtKHnQAAAAJ&hl=en&oi=ao) and [Tomáš Pluskal](https://pluskal.group.uochb.cz/en). My primary research interest is developing AI to discover new molecules, such as drugs or enzymes.
+I am a final-year PhD student at the Czech Technical University in Prague and IOCB Prague, supervised by [Josef Sivic](https://scholar.google.com/citations?user=NCtKHnQAAAAJ&hl=en&oi=ao) and [Tomáš Pluskal](https://pluskal.group.uochb.cz/en). My primary research interest is developing AI to discover new molecules, such as drugs or enzymes.
 
 I have been working on machine learning methods for designing and optimizing protein interactions, as well as for discovering small molecules from nature via mass spectrometry. Currently, I focus on machine learning for enzymes, combining these two research directions. We closely collaborate with my brother, [Roman Bushuiev](https://roman-bushuiev.github.io).
 
