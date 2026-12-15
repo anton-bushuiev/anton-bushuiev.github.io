@@ -96,7 +96,10 @@
         document.addEventListener("keydown", onKey);
         window.addEventListener("scroll", close, { passive: true });
       };
-      img.addEventListener("click", open);
+      // The image is fitted inside a larger frame; the whole frame opens it,
+      // so clicks on the white space around a wide or tall image still work.
+      const frame = img.closest(".abbr figure") || img;
+      frame.addEventListener("click", open);
       img.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();

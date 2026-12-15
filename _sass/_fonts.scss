@@ -389,6 +389,7 @@ html body .publications {
   /* Hover: the figure grows slightly inside its frame and the frame darkens,
      so it reads as something that opens */
   .abbr figure {
+    cursor: zoom-in; /* the whole frame is clickable (see site.js) */
     transition: border-color 0.3s ease;
   }
 
@@ -657,7 +658,9 @@ html body .publications {
   align-items: center;
   justify-content: center;
   padding: s(32px);
-  background: rgba(255, 255, 255, 0.97);
+  /* written as a literal string: the production CSS minifier turns rgba(255, 255, 255, 0.97)
+     into the invalid hsla(0,0,100%,.97), which browsers drop, leaving no backdrop at all */
+  background: #{"rgb(255 255 255 / 97%)"};
   cursor: zoom-out;
   opacity: 0;
   transition: opacity 0.25s ease;
